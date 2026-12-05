@@ -43,4 +43,3 @@ This repository works alongside the **# NextGen V2 DevOps Platform: ArgoCD, GitO
 ## 📄 License
 
 MIT License
-# storage
